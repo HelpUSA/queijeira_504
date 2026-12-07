@@ -247,13 +247,13 @@
       <!-- Quick Category Horizontal Pills Selector Bar -->
       <div class="sticky-cat-nav border-b border-slate-200 rounded-xl bg-white p-1">
         <div class="flex items-center overflow-x-auto no-scrollbar space-x-1">
-          <button v-for="cat in categories" 
+          <button v-for="cat in categoryCards" 
                   :key="'nav-' + cat.id" 
                   @click="openCategoryView(cat)"
                   :class="{ 'active': selectedCategory.id === cat.id }"
                   class="cat-tab-item flex-shrink-0">
             {{ cat.name }}
-            <span class="ml-1 text-xs opacity-70 font-normal">({{ cat.items ? cat.items.length : 0 }})</span>
+            <span class="ml-1 text-xs opacity-70 font-normal">({{ cat.itemCount }})</span>
           </button>
         </div>
       </div>
